@@ -610,7 +610,7 @@ http://s3.xrad.io:8300/stream
 #EXTINF:-1 group-title="Community",Angel Radio (Chichester, Portsmouth & Havant)
 http://n06-eu2.rcs.revma.com:80/cv2dh8bw5znwv
 #EXTINF:-1 group-title="Community",Angel Radio (Isle of Wight)
-http://s3.xrad.io:8054/stream
+http://s2.xrad.io:8522/stream
 #EXTINF:-1 group-title="Community",Apple FM
 http://s26.myradiostream.com:22088/stream
 #EXTINF:-1 group-title="Community",Ashdown Radio
@@ -840,7 +840,7 @@ http://chandra.shoutca.st:8067/live
 #EXTINF:-1 group-title="Community",Hot Digital Online
 http://pollux.shoutca.st:8114/stream
 #EXTINF:-1 group-title="Community",Hot Radio
-http://stream1.hippynet.co.uk:8095/HD
+https://stream1.hippynet.co.uk/stream/hotradio/dorset
 #EXTINF:-1 group-title="Community",House FM
 http://uksoutha.streaming.broadcast.radio:19920/housefm
 #EXTINF:-1 group-title="Community",HRB, Hospital Radio Basingstoke
