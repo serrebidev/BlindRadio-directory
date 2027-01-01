@@ -199,10 +199,10 @@ http://mediaserv33.live-streams.nl:8036/stream
 http://stream.sing-sing-bis.org:8000/singsingFlac
 #EXTINF:-1 group-title="SomaFM",Folk Forward: Indie Folk, Alt-folk and the occasional folk classics. [SomaFM]
 http://ice2.somafm.com/folkfwd-128-aac
-#EXTINF:-1 group-title="SomaFM",Groove Salad (FLAC) [SomaFM]
-https://hls.somafm.com/hls/groovesalad/FLAC/program.m3u8
-#EXTINF:-1 group-title="SomaFM",Groove Salad (320k) [SomaFM]
-https://hls.somafm.com/hls/groovesalad/320k/program.m3u8
+#EXTINF:-1 group-title="SomaFM",Groove Salad (AAC) [SomaFM]
+https://ice1.somafm.com/groovesalad-128-aac
+#EXTINF:-1 group-title="SomaFM",Groove Salad (256k) [SomaFM]
+https://ice1.somafm.com/groovesalad-256-mp3
 #EXTINF:-1 group-title="SomaFM",Groove Salad Surround [SomaFM]
 http://ice4.somafm.com/groovesalad-256-mp3
 #EXTINF:-1 group-title="SomaFM",SomaFM Reggae: Stuff [SomaFM]
