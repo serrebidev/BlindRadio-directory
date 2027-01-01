@@ -9,8 +9,6 @@ https://br-radio.ard-mcdn.de/br/radio/b1obb/hls/192/seglist.m3u8
 https://dispatcher.rndfnk.com/br/br1/schwaben/mp3/mid
 #EXTINF:-1 group-title="BR",Bayern 2 Nord
 https://br-radio.ard-mcdn.de/br/radio/b2/hls/192/seglist.m3u8
-#EXTINF:-1 group-title="BR",Bayern 2 Süd
-https://dispatcher.rndfnk.com/br/br2/live/mp3/mid
 #EXTINF:-1 group-title="BR",Bayern 2
 https://dispatcher.rndfnk.com/br/br2/live/mp3/mid
 #EXTINF:-1 group-title="BR",Bayern 3
@@ -516,8 +514,6 @@ https://radioisw.icecaststream.de/stream/radioisw
 #EXTINF:-1 group-title="J",Jam FM
 http://stream.jam.fm/jamfm-live/mp3-128
 #EXTINF:-1 group-title="J",Jazz Radio 106.8 FM
-https://stream.jazzradio.net/s/0b114127-f311-4cd5-a820-72ab7a2543ae/radio.mp3
-#EXTINF:-1 group-title="J",JazzRadio Berlin
 https://stream.jazzradio.net/s/0b114127-f311-4cd5-a820-72ab7a2543ae/radio.mp3
 #EXTINF:-1 group-title="J",JOKE FM
 https://opml.radiotime.com/Tune.ashx?id=s223567&formats=mp3,aac,ogg,hls
