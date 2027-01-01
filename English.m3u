@@ -41,8 +41,6 @@ http://s33.myradiostream.com:16972/listen.mp3
 http://abc.streamguys1.com/live/newsradio/icecast.audio
 #EXTINF:-1 group-title="Misc",Sky News Australia Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_SKYNEWSAAC.aac
-#EXTINF:-1 group-title="Misc",MSNBC
-https://tunein.cdnstream1.com/3511_96.mp3
 #EXTINF:-1 group-title="Misc",Radio Vaticana English
 https://radio.vaticannews.va/stream-en
 #EXTINF:-1 group-title="Misc",MS Now
