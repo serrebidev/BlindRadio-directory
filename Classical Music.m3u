@@ -98,7 +98,7 @@ http://streaming.azpm.org:80/kuat192.mp3
 #EXTINF:-1 group-title="KUSC",Classical KUSC
 https://playerservices.streamtheworld.com/api/livestream-redirect/KUSCMP256.mp3
 #EXTINF:-1 group-title="KVNO",Classical 90.7, KVNO
-http://kvnovm-hd1.unomaha.edu:8000/listen.aac
+https://das-edge61-sa48-futuri-pit01.cdnstream.com/12396_96k.aac
 #EXTINF:-1 group-title="Linn Classical",Linn Classical
 http://radio.linn.co.uk:8004/autodj
 #EXTINF:-1 group-title="NAXI",NAXI Classic Radio
