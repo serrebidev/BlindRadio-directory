@@ -56,15 +56,15 @@ https://stream.bfmradio.us/stream128/
 #EXTINF:-1 group-title="Chante France",Chante France
 http://stream.chantefrance.com/Chante_France
 #EXTINF:-1 group-title="Chante France",Chante France Emotion
-http://stream.chantefrance.com/cf-emotion
+https://chantefranceemotion.ice.infomaniak.ch/chantefranceemotion-128.mp3
 #EXTINF:-1 group-title="Chante France",Chante France Nouveautés
 https://chantefrancenouveautes.ice.infomaniak.ch/chantefrancenouveautes-128.mp3
 #EXTINF:-1 group-title="Chante France",Chante France 60s
-http://stream.chantefrance.com/cf-60
+https://chantefrance60s.ice.infomaniak.ch/chantefrance60s-128.mp3
 #EXTINF:-1 group-title="Chante France",Chante France 70s
 https://chantefrance70s.ice.infomaniak.ch/chantefrance70s-128.mp3
 #EXTINF:-1 group-title="Chante France",Chante France 80s
-http://stream1.chantefrance.com/cf-80
+https://chantefrance80s.ice.infomaniak.ch/chantefrance80s-128.mp3
 #EXTINF:-1 group-title="Chérie FM",Chérie FM
 https://streaming.nrjaudio.fm/ouuku85n3nje
 #EXTINF:-1 group-title="Chérie FM",Chérie FM Frenchie
@@ -212,7 +212,7 @@ https://icecast.radiofrance.fr/fbtouraine-midfi.mp3?ID=pd569ib97j
 #EXTINF:-1 group-title="Ici",Ici Vaucluse
 https://icecast.radiofrance.fr/fbvaucluse-midfi.mp3?ID=pd569ib97j
 #EXTINF:-1 group-title="Misc",RMC Info Talk Sport
-https://audio.bfmtv.com/rmcradio_128.mp3
+https://hls-rmc.nextradiotv.com/no_ssai/128k/media.m3u8
 #EXTINF:-1 group-title="Misc",Sud Radio
 http://start-sud.ice.infomaniak.ch/start-sud-high.mp3
 #EXTINF:-1 group-title="Misc",Le Figaro Radio
